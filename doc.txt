@@ -1,0 +1,9 @@
+cd deps
+
+pip install huaweicloudsdkcore huaweicloudsdkeps -t .
+
+PS C:\Users\benja\OneDrive\Desktop\private-dependency\lambda-code> dir huaweicloudsdk_ecs_core_py3.9.zip
+
+
+
+python -m zipfile -t .\main.zip
